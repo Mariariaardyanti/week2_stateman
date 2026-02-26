@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:stateman/counter_model.dart';
+import 'package:stateman/models/counter_model.dart';
 import 'package:provider/provider.dart';
-import 'main.dart';
+import '../main.dart';
 
 class MyHomePage extends StatefulWidget {
   const MyHomePage({super.key, required this.title});
