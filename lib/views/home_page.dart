@@ -71,16 +71,26 @@ class _MyHomePageState extends State<MyHomePage> {
             ),
           ),
           
-          floatingActionButton: FloatingActionButton(
-            onPressed: () {
-              counterModel.increment();
-            },
-            child: const Icon(Icons.add),
+           floatingActionButton: Column(
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              FloatingActionButton(
+                heroTag: "increment",
+                onPressed: counterModel.increment,
+                tooltip: 'Increment',
+                child: const Icon(Icons.add),
+              ),
+              const SizedBox(height: 10),
+              FloatingActionButton(
+                heroTag: "decrement",
+                onPressed: counterModel.decrement,
+                tooltip: 'Decrement',
+                child: const Icon(Icons.remove),
+              ),
+            ],
           ),
         );
-      }
+      },
     );
   }
 }
-
-
