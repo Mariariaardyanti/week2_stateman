@@ -61,6 +61,13 @@ class _MyHomePageState extends State<MyHomePage> {
           // action in the IDE, or press "p" in the console), to see the
           // wireframe for each widget.
           mainAxisAlignment: MainAxisAlignment.center,
+          children: [
+              const Text('You have pushed the button this many times:'),
+              Text(
+                counterModel.angka.toString(),
+                style: Theme.of(context).textTheme.headlineMedium,
+              ),
+            ],
             ),
           ),
         );
