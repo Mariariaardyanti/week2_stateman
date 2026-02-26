@@ -70,6 +70,13 @@ class _MyHomePageState extends State<MyHomePage> {
             ],
             ),
           ),
+          
+          floatingActionButton: FloatingActionButton(
+            onPressed: () {
+              counterModel.increment();
+            },
+            child: const Icon(Icons.add),
+          ),
         );
       }
     );
