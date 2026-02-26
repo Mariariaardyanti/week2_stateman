@@ -1,4 +1,6 @@
 import 'package:flutter/material.dart';
+import 'package:stateman/counter_model.dart';
+import 'package:provider/provider.dart';
 import 'main.dart';
 
 class MyHomePage extends StatefulWidget {
@@ -29,8 +31,10 @@ class _MyHomePageState extends State<MyHomePage> {
     // The Flutter framework has been optimized to make rerunning build methods
     // fast, so that you can just rebuild anything that needs updating rather
     // than having to individually change instances of widgets.
-    return Scaffold(
-      appBar: AppBar(
+     return Consumer<CounterModel>(
+      builder: (context, counterModel, child) {
+        return Scaffold(
+          appBar: AppBar(
         // TRY THIS: Try changing the color here to a specific color (to
         // Colors.amber, perhaps?) and trigger a hot reload to see the AppBar
         // change color while the other colors stay the same.
@@ -57,10 +61,12 @@ class _MyHomePageState extends State<MyHomePage> {
           // action in the IDE, or press "p" in the console), to see the
           // wireframe for each widget.
           mainAxisAlignment: MainAxisAlignment.center,
-
-        ),
-      ),//This trailing comma makes auto-formatting nicer for build methods.
+            ),
+          ),
+        );
+      }
     );
   }
 }
+
 
